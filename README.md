@@ -642,6 +642,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [AddMeS](https://addmes.io/)
     - Description: "Add me" directory of Snapchat users.
 
+13. **SnapDataHub**
+    - Link: [SnapDataHub](https://snapdatahub.com/)
+    - Description: Snapchat analytics: public profile stats, Spotlight performance and engagement metrics.
+
 ## WhatsApp
 
 1. **checkwa**
