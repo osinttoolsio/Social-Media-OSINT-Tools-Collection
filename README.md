@@ -243,6 +243,10 @@ Most social media investigations start from a username, email or phone number. T
     - Link: [InstaNavigation](https://instanavigation.com/)
     - Description: Anonymous Instagram story viewing.
 
+18. **iStoryTracker**
+    - Link: [iStoryTracker](https://istorytracker.com/)
+    - Description: View currently available Stories of a public Instagram account by username without logging in; paid plans add Story tracking and archiving.
+
 ## LinkedIn
 
 1. **RecruitEm**
